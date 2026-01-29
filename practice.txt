@@ -1,0 +1,93 @@
+--Pseudocode Practice Assignment--
+
+
+--PSEUDOCODE #1--
+//Take user input
+var UserText = '' //Hold string from user
+
+
+FUNCTION askForInput
+  PRINT "Please input the phrase you wish to convert to all caps."
+
+  UserText = USER_INPUT
+
+//Check for valid inputs
+
+FUNCTION verifyInput //check that the input is valid and return true, else return false.
+  if Input is valid return true
+
+  else if Input is invalid 
+    askForInput
+    verifyInput
+
+//Call functions to run program.
+askForInput
+
+verifyInput
+
+print UserText.allCaps //Print user text in all capitals
+
+--PSEUDOCODE #2--
+int firstNumber
+int secondNumber
+
+
+PRINT "Please enter the first number to add."
+firstNumber = Input from User
+if firstNumber.IsInteger = false 
+  PRINT "Please enter a whole number without any letters or other symbols.
+else
+  PRINT "Please enter the second number to add."
+  secondNumber = Input from user
+  if secondNumber.IsInteger = false 
+  PRINT "Please enter a whole number without any letters or other symbols.
+
+PRINT firstNumber + secondNumber
+
+
+--PSEUDOCODE #3--
+doOutput = false
+currentNumber = 0
+
+while doOutput = false //Keep looping until user breaks loop.
+  Ask user for Input
+  PRINT "Please input a number to add."
+  currentNumber = currentNumber + User Input
+  PRINT "Would you like to add another number? Y/N"
+  //Wait for user input
+  if User Input = 'N'
+    doOutput = true
+
+print "The numbers all added equals " currentNumber "."
+
+--PSEUDOCODE #4--
+int maxNumber
+int randNumber 
+bool gameEnd = false
+
+
+while gameEnd = false
+  PRINT "Please enter a maximum range for the number."
+  Set maxNumber to User Input
+  Verify randNumber is only integers, if not, reprompt
+  PRINT randNumber = RANGE(0, maxNumber) //set variable to be random number between 0 and the user input.
+  PRINT "Would you like to go again? Y/N"
+  Wait for Y/N input
+  If user input equals N
+    gameEnd = true
+
+--Pseudocode #5--
+
+randomNumber = RandomNumber.Range(0, 100)
+
+if USERINPUT EQUALS 0 
+  PRINT "Ask your math professor."
+    else if randomNumber % 2 == 0 
+      PRINT "RIGHT"
+    else
+      PRINT "LEFT"
+
+
+  
+  
+  
